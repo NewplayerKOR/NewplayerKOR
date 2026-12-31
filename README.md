@@ -26,9 +26,9 @@ Java와 Spring Boot 중심으로 백엔드를 개발합니다.
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[약이음 (Phill-log)](https://github.com/NewplayerKOR/yakieum-be)** ([FE](https://github.com/NewplayerKOR/yakieum-fe)) | 복약 지도 및 약물 정보 서비스 | `Java`, `Spring Boot`, `PostgreSQL`, `Redis`, `React`, `TypeScript` |
-| **[CoffeeProd](https://github.com/NewplayerKOR/CoffeeProd)** ([FE](https://github.com/NewplayerKOR/CoffeeProd_front)) | 커피 원두 비교·추천 및 주문 서비스 | `Java`, `Spring Boot`, `JPA`, `PostgreSQL`, `Redis`, `Flyway`, `Docker`, `Next.js`, `TypeScript` |
-| **[MOCI (디딤돌)](https://github.com/NewplayerKOR/WEB6_8_MOCI_BE)** | 디지털 소외계층 교육 플랫폼 백엔드 (데브코스 최종 프로젝트) | `Java`, `Spring Boot`, `JPA`, `QueryDSL`, `MySQL`, `AWS S3`, `WebSocket`, `Docker`, `Terraform` |
+| **[약이음 (Phill-log) (BE)](https://github.com/NewplayerKOR/yakieum-be)** | 복약 지도 및 약물 정보 서비스 백엔드 | `Java`, `Spring Boot`, `JPA`, `PostgreSQL`, `Redis`, `Flyway`, `Docker` |
+| **[CoffeeProd (BE)](https://github.com/NewplayerKOR/CoffeeProd)** | 커피 원두 비교·추천 및 주문 서비스 백엔드 | `Java`, `Spring Boot`, `JPA`, `PostgreSQL`, `Redis`, `Flyway`, `Docker` |
+| **[MOCI (디딤돌) (BE)](https://github.com/NewplayerKOR/WEB6_8_MOCI_BE)** | 디지털 소외계층 교육 플랫폼 백엔드 (데브코스 최종 프로젝트) | `Java`, `Spring Boot`, `JPA`, `QueryDSL`, `MySQL`, `AWS S3`, `WebSocket`, `Docker`, `Terraform` |
 | **[img-gen-studio](https://github.com/NewplayerKOR/img-gen-studio)** | 이미지 병렬 생성 데스크톱 앱 | `Rust`, `Tauri`, `TypeScript`, `React` |
 
 ---
