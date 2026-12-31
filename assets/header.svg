@@ -1,0 +1,91 @@
+<svg width="860" height="180" viewBox="0 0 860 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="860" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#112432"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="42" x2="0" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#334155" opacity="0.65"/>
+    </pattern>
+    <linearGradient id="dotFade" x1="360" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="dotMask">
+      <rect x="360" y="0" width="500" height="180" fill="url(#dotFade)"/>
+    </mask>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font: 600 12px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      letter-spacing: 0.14em;
+      fill: #34d399;
+    }
+    .title {
+      font: 700 38px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      letter-spacing: -0.02em;
+      fill: #f8fafc;
+    }
+    .sub {
+      font: 400 14px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      fill: #94a3b8;
+    }
+    .bar {
+      transform-origin: 48px 42px;
+      animation: growBar 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .slide {
+      opacity: 0;
+      animation: slideIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards;
+    }
+    .pulse {
+      animation: pulseDot 2.6s ease-in-out infinite;
+    }
+    @keyframes growBar {
+      from { transform: scaleY(0); }
+      to { transform: scaleY(1); }
+    }
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateX(-10px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <!-- Background -->
+  <rect x="0.5" y="0.5" width="859" height="179" rx="14" fill="url(#bg)" stroke="#1e293b"/>
+  <rect x="0.5" y="0.5" width="859" height="179" rx="14" fill="url(#glow)"/>
+  <rect x="360" y="1" width="499" height="178" rx="14" fill="url(#dots)" mask="url(#dotMask)"/>
+
+  <!-- Subtle Geometric Accent (Right) -->
+  <g opacity="0.22" stroke="#10b981" stroke-width="1">
+    <path d="M680 180 L760 100 L860 100" fill="none"/>
+    <path d="M720 180 L790 110 L860 110" fill="none" stroke-opacity="0.6"/>
+    <circle cx="760" cy="100" r="3" fill="#10b981"/>
+    <circle cx="790" cy="110" r="2.5" fill="#34d399"/>
+  </g>
+
+  <!-- Left Emerald Accent Bar -->
+  <rect class="bar" x="48" y="42" width="4" height="96" rx="2" fill="url(#accentBar)"/>
+
+  <!-- Text Group -->
+  <g class="slide">
+    <circle class="pulse" cx="74" cy="54" r="3.5" fill="#10b981"/>
+    <text x="86" y="58" class="eyebrow">BACKEND DEVELOPER</text>
+    <text x="70" y="106" class="title">NewplayerKOR</text>
+    <text x="70" y="135" class="sub">Java · Spring Boot · PostgreSQL · Docker</text>
+  </g>
+</svg>

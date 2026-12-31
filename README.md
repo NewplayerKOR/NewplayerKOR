@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=18181b&height=140&section=header&text=NewplayerKOR&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Backend%20Developer&descAlignY=68&descSize=15&animation=fadeIn" width="100%" />
+  <img src="./assets/header.svg" width="100%" alt="NewplayerKOR - Backend Developer" />
 </div>
 
 ## About
@@ -36,5 +36,5 @@ Java와 Spring Boot 중심으로 백엔드를 개발합니다.
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api?username=NewplayerKOR&show_icons=true&theme=transparent&hide_border=true&title_color=3b82f6&icon_color=3b82f6&text_color=94a3b8" /> <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=NewplayerKOR&layout=compact&theme=transparent&hide_border=true&title_color=3b82f6&text_color=94a3b8" />
+  <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api?username=NewplayerKOR&show_icons=true&hide_rank=true&theme=transparent&hide_border=true&title_color=10b981&icon_color=10b981&text_color=94a3b8" /> <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=NewplayerKOR&layout=compact&theme=transparent&hide_border=true&title_color=10b981&text_color=94a3b8" />
 </p>
